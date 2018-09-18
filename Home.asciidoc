@@ -1,16 +1,19 @@
 Command name: ntfs-3g.secaudit(e,h,r,s,u)
+
 Command description:
-ntfs-3g.secaudit displays the ownership and permissions of a set of files on an NTFS file system, and checks their consistency.                
+ 
+ntfs-3g.secaudit displays the ownership and permissions of a set of files on an NTFS file system, and checks their consistency.      
+          
 ( -e - setting extra backed-up   
        parameters (in 
-       conjunction with -s)
+       conjunction with -s),
   -h - displaying hexadecimal      
        security descriptors                        
-        saved in a file
-  -r - recursing in a directory
-  -s - setting backed-up ACLs
+        saved in a file,
+  -r - recursing in a directory,
+  -s - setting backed-up ACLs,
   -u - getting a user mapping 
-       proposal)
+       proposal).
 
 Program photo link:https://photos.app.goo.gl/BN5A5xxVHTMZBE2v9
 
