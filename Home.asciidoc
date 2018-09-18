@@ -1,5 +1,6 @@
-Command name:ntfs-3g.secaudit(e,h,r,s,u)
-Command description:ntfs-3g.secaudit displays the ownership and permissions of a set of files on an NTFS file system, and checks their consistency. 
+Command name: ntfs-3g.secaudit(e,h,r,s,u)
+Command description:
+ntfs-3g.secaudit displays the ownership and permissions of a set of files on an NTFS file system, and checks their consistency.                
 ( -e - setting extra backed-up   
        parameters (in 
        conjunction with -s)
