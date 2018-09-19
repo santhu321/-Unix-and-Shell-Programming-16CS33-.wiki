@@ -19,4 +19,10 @@ Output explanation: cannot change sudoers to gid 0 , permission not permitted an
 Invalid command are shown
 
 
-Program photo link:https://photos.app.goo.gl/BN5A5xxVHTMZBE2v9
+Program photo link:
+[[|https://github.com/santhu321/-Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot_20180918-101439.png]]
+[[|https://github.com/santhu321/-Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot_20180918-101801.png]]
+[[|https://github.com/santhu321/-Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot_20180918-101936.png]]
+[[|https://github.com/santhu321/-Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot_20180918-102211.png]]
+[[|https://github.com/santhu321/-Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot_20180918-102407.png]]
+[[|https://github.com/santhu321/-Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot_20180918-102623.png]]
