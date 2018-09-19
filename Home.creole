@@ -15,7 +15,8 @@ ntfs-3g.secaudit displays the ownership and permissions of a set of files on an 
   -u - getting a user mapping 
        proposal).
 
-Program photo link:https://photos.app.goo.gl/BN5A5xxVHTMZBE2v9
-
 Output explanation: cannot change sudoers to gid 0 , permission not permitted and 
 Invalid command are shown
+
+
+Program photo link:https://photos.app.goo.gl/BN5A5xxVHTMZBE2v9
